@@ -1,1 +1,1 @@
-Welcome to the Rewritten_ConsumeFood wiki!
+Welcome to the ConsumeFood wiki!
