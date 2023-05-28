@@ -12,7 +12,21 @@ Same as Cooldown-Setting in config.yml
 ```
 
 # CustomFood Configuration
+- How to edit with file (customfood.yml)
 ```
+CustomFood:
+  <internalname>:
+    Material: apple
+    Name: test
+    Lore:
+    - '&atest lore'
+    ...
+```
+
+- Description
+```
+<internalname>: The identifying name of the custom food
+
 Material: material
 
 Name: the name to be displayed on the item
