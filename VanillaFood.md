@@ -31,7 +31,7 @@ personal: the cooldown is applied for each food
 disable: cooldown is disabled
 ```
 
-# food Configuration
+# Food Configuration
 ```
 FoodLevel: food level to recover
 
