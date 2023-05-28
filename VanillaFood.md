@@ -25,6 +25,7 @@ But this doesn't play the food eating animation.
 # Cooldown-Setting Configuration
 ```
 Available Type values: [global, personal, disable]
+
 global: all food cooldown is applied as global_cooldown value
 personal: the cooldown is applied for each food
 disable: cooldown is disabled
@@ -33,7 +34,9 @@ disable: cooldown is disabled
 # food Configuration
 ```
 FoodLevel: food level to recover
+
 Saturation: saturation to recover
+
 Cooldown: Used when Cooldown-Setting is enabled and the type is personal
 
 PotionEffect: Potion effect to be applied (Format: <potionType>:<level>:<duration>:<chance>)
