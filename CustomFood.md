@@ -29,6 +29,9 @@ CustomFood:
 
 Material: material
 
+TextureValue: Texture value to use when the material is player_head
+(Example: https://minecraft-heads.com/custom-heads/decoration/62255-health-kit, Use the value Value which can be found in Other in the link)
+
 Name: the name to be displayed on the item
 
 Data: Custom Model Data
