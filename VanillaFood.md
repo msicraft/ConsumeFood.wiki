@@ -39,7 +39,7 @@ Saturation: saturation to recover
 
 Cooldown: Used when Cooldown-Setting is enabled and the type is personal
 
-PotionEffect: Potion effect to be applied (Format: <potionType>:<level>:<duration>:<chance>)
+PotionEffect: Potion effect to be applied (Format: <potionType>:<level>:<duration>:<chance> | chance: 1 = 100%, 0.1 = 10%)
 potionType can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
 
 Command: command to be executed (Format: <executeType>:<command> | Available executeType = [console, player])
