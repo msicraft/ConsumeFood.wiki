@@ -1,4 +1,3 @@
-# Main
 CustomFood can be configured in customfood.yml
 
 # CustomFood-Disable-Block_Place Configuration
