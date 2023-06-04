@@ -1,5 +1,4 @@
-# Main
-- **VanillaFood can be configured in config.yml**
+**VanillaFood can be configured in config.yml**
 
 # CustomSetting Configuration
 - This does not change the in-game hunger bar
