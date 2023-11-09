@@ -64,5 +64,21 @@ DisableEnchant: If true, prevent item enchant
 Sound: sound to be played (Format: <sound>:<volume>:<pitch>:<category>) 
 Category default: master
 
-Souund Category:https://helpch.at/docs/1.16.1/org/bukkit/SoundCategory.html
+Souund Category: https://helpch.at/docs/1.16.1/org/bukkit/SoundCategory.html
+
+Action: Mechanic that activates when the trigger is met (Format: <ActionMechanic>{Attributes} @<ActionTrigger>)
+
+```
+
+# Action
+```
+ActionMechanic (Attributes)
+- give (internalname, amount)
+
+ActionTrigger
+- leftclick
+- shiftleftclick
+- rightclick
+- shiftrightclick
+- consume
 ```
